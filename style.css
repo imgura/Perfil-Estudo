@@ -1,0 +1,158 @@
+@charset "UTF-8";
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: url("imagens/background23.png") no-repeat center center fixed; background-size: cover;
+}
+
+       /* Container principal do site, onde fica o conteúdo */
+main {
+    background-color: rgba(0, 0, 0, 0.3); /* fundo semi-transparente */ backdrop-filter: blur(20px); /* aplica o desfoque */ -webkit-backdrop-filter: blur(10px); /* suporte para Safari */
+    padding: 20px;
+    display: block;
+    max-width: 1200px;
+    text-align: center;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 30px;
+}
+
+/* Foto de perfil do site */
+.perfil {
+    width: 250px;
+    object-fit: cover;
+    height: 280px;
+    box-shadow: #f0f0f0 0px 0px 10px;
+    border-radius: 50%;
+    display: block;
+    margin: 40px auto;
+    transition: transform 1s ease;
+}
+
+
+h1 {
+    font-size: 50px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+                                    /* titulos do site primeira seção */
+h2 {
+    font-size: 20px;
+    color: #ffffff;
+}
+                        /* Fim da primeira seção */
+
+                        /* inicio segunda seção "Estudos em Andamento" */
+.imgs {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 100px;
+}
+.imgs img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: #000000 0px 0px 10px;
+    transition: transform 0.3s ease;
+}
+.imgs img:hover {
+    transform: scale(1.1);
+}
+                    /*  Titulo da seção */
+.estudos h2 {
+    font-size: 50px;
+    color: #ffffff;
+    margin-top: 100px;
+}
+
+#profile-pic { 
+    transition: transform 1s ease; } 
+    
+
+
+@keyframes girarTresVezes { 
+    0% { transform: rotateY(0deg); } 
+    100%{ transform: rotateY(1080deg); } /* 3 voltas = 360 * 3 */}  
+    
+    
+.girar { animation: girarTresVezes 1s ease-in-out; /* animação rápida */}
+
+#btn-girar {
+    background: linear-gradient(135deg, #2b0496, #b30623); /* degrade divertido */
+    color: #fff; /* texto branco para contraste */
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 30px; /* bordas arredondadas */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* sombra para destacar */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#btn-girar:hover {
+    transform: scale(1.1); /* cresce um pouquinho ao passar o mouse */
+    box-shadow: 0 6px 14px rgba(0,0,0,0.4); /* sombra mais forte no hover */
+}
+
+#btn-girar:active {
+    transform: scale(0.95); /* efeito de clique */
+}
+
+
+p {
+    font-size: 18px;
+    color: #ffffff;
+    margin-top: 20px;
+    padding-top: 50px;
+}
+
+.tabela-estudos {
+    color: #ffffff;
+    margin: 20px auto;
+    border: #ffffff 2px solid;
+    width: 80%;
+    background-color: rgba(0, 0, 0, 0.1); /* fundo semi-transparente para a tabela */
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#btn-home {
+    background: linear-gradient(135deg, #830000, #0c1bf1); /* degrade */
+    color: #fff; /* texto branco para contraste */
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 30px; /* bordas arredondadas */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* sombra para destacar */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: block;
+}
+
+.htmlh1 {
+    font-size: 50px;
+    color: #ffffff;
+}
+
+tbody tr{
+    background-color: rgba(255, 255, 255, 0.829); /* linhas pares com fundo semi-transparente */
+    color: #000000;
+}
+
+th {
+    background-color: rgb(255, 255, 255); /* fundo escuro para os cabeçalhos */
+    color: #000000;
+}
+
+.estruturahtml {
+    width: 600px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: #000000 0px 0px 10px;
+    margin: 0 auto;
+}

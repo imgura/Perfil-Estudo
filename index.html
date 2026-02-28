@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biazon Estudos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="imagens/faviconbeemo.png" type="image/x-icon">
+</head>
+<body>
+    <main>
+        <section class="bio">    <!-- Seção de biografia = Class bio-->
+            <h1>Gustavo Biazon</h1>
+            <h2>Estudante de Análise e Desenvolvimento de Sistemas</h2>
+            <img src="imagens/fotoperfil.png" alt="Foto de perfil de Gustavo Biazon" class="perfil" id="profile-pic">   <!-- Imagem de perfil com ID para manipulação via JavaScript -->
+            <button id="btn-girar" class="botao">Girar Foto </button>   <!-- Botão para acionar a função de girar a foto -->
+        </section>
+
+        <section class="estudos">
+            <h2> Estudos em Andamento </h2>
+            <ul type="none" class="imgs">   <!-- Lista de imagens representando os estudos em andamento = Class imgs-->
+                <li> <a href="html.html" rel="next"> <img src="imagens/HTMLogo.png" alt="logo html"> </a> </li>
+                <li> <a href="css.html" rel="next"> <img src="imagens/cssimg.png" alt="logo css"> </a> </li>
+                <li> <a href="js.html" rel="next"> <img src="imagens/javascriptlogo.png" alt="logo javascript"> </a> </li>
+            </ul>
+    </main>
+    <script src="function.js"></script>   <!-- Link para o arquivo JavaScript  -->   
+</body>
+</html>
